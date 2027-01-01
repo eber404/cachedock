@@ -1,4 +1,4 @@
-# CacheDock
+# ![CacheDock — A pixel art spaceship delivers folders to an orbital storage station](assets/orbital-dock.png)
 
 CacheDock keeps development caches on an external drive while it's connected to your Mac. Unplug the drive and your tools use the internal SSD. Reconnect it and CacheDock switches back to the external caches, then deletes the temporary copies on the SSD.
 
